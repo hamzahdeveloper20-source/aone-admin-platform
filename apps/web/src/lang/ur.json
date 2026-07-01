@@ -1,0 +1,106 @@
+{
+  "app": {
+    "name": "اے ون ایڈمن",
+    "hubName": "اے ون بزنس ہب",
+    "tagline": "سپر ایڈمن اور مینیجر پلیٹ فارم",
+    "secureNote": "JWT محفوظ · PostgreSQL · Firebase نہیں"
+  },
+  "auth": {
+    "login": "سائن ان",
+    "loginTitle": "خوش آمدید",
+    "loginSubtitle": "اپنے بزنس ہب ڈیش بورڈ میں سائن ان کریں",
+    "email": "ای میل ایڈریس",
+    "password": "پاس ورڈ",
+    "forgot": "پاس ورڈ بھول گئے؟",
+    "submit": "سائن ان",
+    "logout": "سائن آؤٹ",
+    "invalid": "ای میل یا پاس ورڈ غلط ہے"
+  },
+  "setup": {
+    "badge": "پہلی دفعہ سیٹ اپ",
+    "title": "اپنا بزنس ہب شروع کریں",
+    "subtitle": "۴ آسان مراحل — منٹوں میں آپ کا ایڈمن کمانڈ سینٹر",
+    "steps": {
+      "business": "کاروبار",
+      "branch": "برانچ",
+      "admin": "ایڈمن",
+      "review": "جائزہ"
+    },
+    "step1": {
+      "title": "کاروبار کی معلومات",
+      "desc": "اپنے زیورات کے کاروبار کے بارے میں بتائیں",
+      "businessName": "دکان / کاروبار کا نام",
+      "businessNamePh": "مثال: اے ون جیولری",
+      "shopPhone": "دکان کا فون",
+      "shopPhonePh": "+92-300-1234567",
+      "currency": "کرنسی"
+    },
+    "step2": {
+      "title": "پہلی برانچ",
+      "desc": "آپ کی مرکزی دکان یا شو روم",
+      "branchName": "برانچ کا نام",
+      "branchNamePh": "مثال: مین شو روم",
+      "branchCode": "برانچ کوڈ",
+      "branchCodePh": "مثال: JM-1",
+      "address": "پتہ (اختیاری)",
+      "addressPh": "دکان کا پتہ"
+    },
+    "step3": {
+      "title": "سپر ایڈمن اکاؤنٹ",
+      "desc": "تمام برانچز اور رپورٹس تک مکمل رسائی",
+      "adminName": "آپ کا نام",
+      "adminNamePh": "پورا نام",
+      "adminEmail": "ایڈمن ای میل",
+      "adminEmailPh": "admin@yourshop.com",
+      "adminPassword": "پاس ورڈ",
+      "confirmPassword": "پاس ورڈ دوبارہ",
+      "passwordHint": "کم از کم ۸ حروف"
+    },
+    "step4": {
+      "title": "جائزہ اور آغاز",
+      "desc": "تصدیق کریں سب کچھ درست ہے",
+      "launch": "بزنس ہب شروع کریں",
+      "launching": "سیٹ اپ ہو رہا ہے..."
+    },
+    "nav": {
+      "back": "واپس",
+      "next": "آگے بڑھیں",
+      "skipNote": "مائیگریشن کے بعد سیٹ اپ خود بند ہو جائے گا"
+    },
+    "success": "بزنس ہب تیار ہے! اب سائن ان کریں۔",
+    "errors": {
+      "passwordMismatch": "پاس ورڈ مماثل نہیں",
+      "required": "براہ کرم تمام ضروری فیلڈز بھریں"
+    }
+  },
+  "admin": {
+    "dashboard": "ڈیش بورڈ",
+    "users": "صارفین",
+    "branches": "برانچز",
+    "customers": "گاہک",
+    "bills": "بل",
+    "cashflow": "کیش فلو",
+    "reports": "رپورٹس",
+    "backup": "بیک اپ اور ایکسپورٹ",
+    "settings": "ترتیبات",
+    "groups": {
+      "overview": "جائزہ",
+      "management": "انتظام",
+      "finance": "مالیات",
+      "reportsLogs": "رپورٹس اور لاگز",
+      "data": "ڈیٹا"
+    }
+  },
+  "manager": {
+    "dashboard": "ڈیش بورڈ",
+    "bills": "بل",
+    "customers": "گاہک",
+    "cashflow": "کیش فلو",
+    "reports": "رپورٹس"
+  },
+  "common": {
+    "welcome": "خوش آمدید",
+    "loading": "لوڈ ہو رہا ہے...",
+    "unauthorized": "آپ کو اس صفحے تک رسائی نہیں"
+  }
+}

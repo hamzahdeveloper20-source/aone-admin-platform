@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env
+
+# Build output
+dist/
+build/
+apps/api/dist/
+apps/web/dist/
+
+# Prisma
+apps/api/prisma/*.db
+apps/api/prisma/*.db-journal
+
+# Migration data (sensitive exports)
+data/*.json
+data/*.zip
+backups/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# PM2
+.pm2/
+
+# TypeScript cache
+*.tsbuildinfo

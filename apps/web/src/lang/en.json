@@ -1,0 +1,106 @@
+{
+  "app": {
+    "name": "A One Admin",
+    "hubName": "A One Business Hub",
+    "tagline": "Super Admin & Manager Platform",
+    "secureNote": "JWT secured · PostgreSQL · No Firebase"
+  },
+  "auth": {
+    "login": "Sign In",
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your Business Hub dashboard",
+    "email": "Email Address",
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "submit": "Sign In",
+    "logout": "Sign Out",
+    "invalid": "Invalid email or password"
+  },
+  "setup": {
+    "badge": "First Time Setup",
+    "title": "Launch Your Business Hub",
+    "subtitle": "4 quick steps — your admin command center in minutes",
+    "steps": {
+      "business": "Business",
+      "branch": "Branch",
+      "admin": "Admin",
+      "review": "Review"
+    },
+    "step1": {
+      "title": "Business Profile",
+      "desc": "Tell us about your jewelry business",
+      "businessName": "Shop / Business Name",
+      "businessNamePh": "e.g. A One Jewelry",
+      "shopPhone": "Shop Phone",
+      "shopPhonePh": "+92-300-1234567",
+      "currency": "Currency"
+    },
+    "step2": {
+      "title": "First Branch",
+      "desc": "Your main store or showroom",
+      "branchName": "Branch Name",
+      "branchNamePh": "e.g. Main Showroom",
+      "branchCode": "Branch Code",
+      "branchCodePh": "e.g. JM-1",
+      "address": "Address (optional)",
+      "addressPh": "Shop address"
+    },
+    "step3": {
+      "title": "Super Admin Account",
+      "desc": "Full access to all branches & reports",
+      "adminName": "Your Name",
+      "adminNamePh": "Full name",
+      "adminEmail": "Admin Email",
+      "adminEmailPh": "admin@yourshop.com",
+      "adminPassword": "Password",
+      "confirmPassword": "Confirm Password",
+      "passwordHint": "Minimum 8 characters"
+    },
+    "step4": {
+      "title": "Review & Launch",
+      "desc": "Confirm everything looks correct",
+      "launch": "Launch Business Hub",
+      "launching": "Setting up..."
+    },
+    "nav": {
+      "back": "Back",
+      "next": "Continue",
+      "skipNote": "After migration import, setup auto-skips"
+    },
+    "success": "Business Hub is ready! Please sign in.",
+    "errors": {
+      "passwordMismatch": "Passwords do not match",
+      "required": "Please fill all required fields"
+    }
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "branches": "Branches",
+    "customers": "Customers",
+    "bills": "Bills",
+    "cashflow": "Cash Flow",
+    "reports": "Reports",
+    "backup": "Backup & Export",
+    "settings": "Settings",
+    "groups": {
+      "overview": "Overview",
+      "management": "Management",
+      "finance": "Finance",
+      "reportsLogs": "Reports & Logs",
+      "data": "Data"
+    }
+  },
+  "manager": {
+    "dashboard": "Dashboard",
+    "bills": "Bills",
+    "customers": "Customers",
+    "cashflow": "Cash Flow",
+    "reports": "Reports"
+  },
+  "common": {
+    "welcome": "Welcome back",
+    "loading": "Loading...",
+    "unauthorized": "You do not have access to this page"
+  }
+}

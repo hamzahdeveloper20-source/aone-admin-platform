@@ -1,0 +1,31 @@
+{
+  "name": "aone-admin-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A One Jewelry — Admin & Manager platform (PostgreSQL + JWT, no Firebase)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@aone/api & npm run dev --workspace=@aone/web",
+    "dev:api": "npm run dev --workspace=@aone/api",
+    "dev:web": "npm run dev --workspace=@aone/web",
+    "build": "npm run build --workspace=@aone/shared && npm run build --workspace=@aone/api && npm run build --workspace=@aone/web",
+    "postinstall": "npm run build --workspace=@aone/shared",
+    "db:migrate": "npm run db:migrate --workspace=@aone/api",
+    "db:seed": "npm run db:seed --workspace=@aone/api",
+    "db:studio": "npm run db:studio --workspace=@aone/api",
+    "migrate:dry-run": "tsx scripts/migrate-from-firebase-json.ts --dry-run",
+    "migrate": "tsx scripts/migrate-from-firebase-json.ts",
+    "migrate:verify": "tsx scripts/verify-migration.ts",
+    "migrate:rollback": "tsx scripts/rollback-migration.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
